@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang-pt-br>
+<html lang="pt-br">
   <head>
     <meta charset="UTF-8" />
     <meta http-equiv="X-UA-Compatible" content="IE-edge" />
@@ -13,22 +13,20 @@
       referrerpolicy="no-referrer"
     />
     <link rel="stylesheet" href="css/style.css" />
-    <title>Techwork | Responsive</title>
+    <title>Manutenção Expressa | Fornos e Fogões</title>
   </head>
   <body>
-    <header id="home" style="background-image: url('img/background-home.jpg')">
+    <header id="home" style="background-image: url('img/hero-background.jpg')">
       <div class="container">
         <nav>
-          <a href="index.html">
-            <img src="img/logo.png" alt="Logo" />
-          </a>
+          <a href="index.html" class="logo"> Manutenção Expressa </a>
           <ul class="ul">
-            <a href="#home">Home</a>
-            <a href="#conteudo">Conteúdo</a>
+            <a href="#home">Início</a>
             <a href="#servicos">Serviços</a>
-            <a href="#clientes">Clientes</a>
-            <a href="#sobre">Sobre nós</a>
-            <a class="btn" href="#contato">Contato</a>
+            <a href="#beneficios">Benefícios</a>
+            <a href="#depoimentos">Depoimentos</a>
+            <a href="#contato">Contato</a>
+            <a class="btn" href="#contato">Solicitar Orçamento</a>
 
             <div class="close-icon" onclick="closeMenu()">
               <i class="fa fa-times-circle"></i>
@@ -41,363 +39,173 @@
         </nav>
       </div>
 
-      <!-- Seção Banner ------------------------------------>
+      <!-- Seção Hero -->
       <section class="banner">
         <div class="banner-text">
-          <h1>Techwork</h1>
-          <p>Constuimos sua marca com habilidades no código e design</p>
-          <a class="btn animate-btn" href="contato.html">Entar em contato</a>
+          <h1>Seu forno ou fogão parou? Nós resolvemos rápido!</h1>
+          <p>Especialistas em manutenção residencial com atendimento rápido e garantido.</p>
+          <a class="btn animate-btn" href="#contato">Agendar visita agora</a>
         </div>
       </section>
     </header>
 
-    <!-- Seção Conteúdo ------------------------------------->
-    <section id="conteudo" class="conteudo">
-      <div class="container">
-        <div class="rows-cards">
-          <!-- row card item 1-->
-          <div class="row-card-item">
-            <h3>Faça mais com Techwork</h3>
-            <p>
-              Criação de websites, loja virtual, blogues para pequenas, médias e
-              grandes empresas. Ter um site online nunca foi tão fácil.
-            </p>
-          </div>
-          <span><img src="img/security1.png" alt="" /></span>
-
-          <!-- row card item 2-->
-          <span><img src="img/security2.png" alt="" /></span>
-          <div class="row-card-item">
-            <h3>Ter um website nunca foi tão fácil</h3>
-            <p>
-              Agora com a nosa empresa ter um website é algo simplesmente fácil,
-              basta entrar em contato e nós vamos desenvolver o seu website em
-              tempo redord para você começar a conquistar o mundo.
-            </p>
-          </div>
-
-          <!-- row card item 3-->
-          <div class="row-card-item">
-            <h3>Tenha um website seguro</h3>
-            <p>
-              Nós trabalhamos com tecnologias atualizadas, eficientes e as mais
-              seguras do mercado, assim conseguimos entregar os serviços de
-              backup e manutenção do seu site em tempo record.
-            </p>
-          </div>
-          <span><img src="img/security3.png" alt="" /></span>
-        </div>
-      </div>
-    </section>
-    <!--End Conteúdo  --------------------------------------->
-
-    <!-- Seção Serviços ------------------------------------->
+    <!-- Seção de Serviços -->
     <section id="servicos" class="servicos">
       <div class="container">
-        <h3>Nossos Serviços</h3>
-        <p>Conheça os nossos melhores serviços</p>
+        <h3>O que fazemos</h3>
         <div class="rows-cards">
-          <!-- row card item 1-->
           <div class="row-card-item">
-            <img src="img/cloud.png" alt="" />
-            <p class="serv-name"><strong>Serviços em nuvem</strong></p>
-            <p class="serv-text">
-              Lorem ipsum dolor sit amet consectetur adipisicing elit.
-              Perferendis reprehenderit, dicta quasi incidunt facilis optio
-              soluta aut debitis sunt sint velit.
-            </p>
+            <i class="fa fa-fire"></i>
+            <p class="serv-name"><strong>Manutenção de fornos elétricos e a gás</strong></p>
           </div>
-
-          <!-- row card item 2-->
           <div class="row-card-item">
-            <img src="img/digital-marketing.png" alt="" />
-            <p class="serv-name"><strong>Marketing digital</strong></p>
-            <p class="serv-text">
-              Lorem ipsum dolor sit amet consectetur adipisicing elit.
-              Perferendis reprehenderit, dicta quasi incidunt facilis optio
-              soluta aut debitis sunt sint velit.
-            </p>
+            <i class="fa fa-wrench"></i>
+            <p class="serv-name"><strong>Reparos em fogões de todas as marcas</strong></p>
           </div>
-
-          <!-- row card item 3-->
           <div class="row-card-item">
-            <img src="img/seo.png" alt="" />
-            <p class="serv-name"><strong>SEO</strong></p>
-            <p class="serv-text">
-              Lorem ipsum dolor sit amet consectetur adipisicing elit.
-              Perferendis reprehenderit, dicta quasi incidunt facilis optio
-              soluta aut debitis sunt sint velit.
-            </p>
+            <i class="fa fa-shield"></i>
+            <p class="serv-name"><strong>Troca de peças com garantia</strong></p>
           </div>
-
-          <!-- row card item 4-->
           <div class="row-card-item">
-            <img src="img/virtual_store.png" alt="" />
-            <p class="serv-name"><strong>Criação de loja virtual</strong></p>
-            <p class="serv-text">
-              Lorem ipsum dolor sit amet consectetur adipisicing elit.
-              Perferendis reprehenderit, dicta quasi incidunt facilis optio
-              soluta aut debitis sunt sint velit.
-            </p>
+            <i class="fa fa-cog"></i>
+            <p class="serv-name"><strong>Limpeza técnica e preventiva</strong></p>
           </div>
-
-          <!-- row card item 5-->
           <div class="row-card-item">
-            <img src="img/layer.png" alt="" />
-            <p class="serv-name"><strong>Identidade visual & design</strong></p>
-            <p class="serv-text">
-              Lorem ipsum dolor sit amet consectetur adipisicing elit.
-              Perferendis reprehenderit, dicta quasi incidunt facilis optio
-              soluta aut debitis sunt sint velit.
-            </p>
-          </div>
-
-          <!-- row card item 6-->
-          <div class="row-card-item">
-            <img src="img/manager.png" alt="" />
-            <p class="serv-name"><strong>Criação de conteúdo</strong></p>
-            <p class="serv-text">
-              Lorem ipsum dolor sit amet consectetur adipisicing elit.
-              Perferendis reprehenderit, dicta quasi incidunt facilis optio
-              soluta aut debitis sunt sint velit.
-            </p>
+            <i class="fa fa-star"></i>
+            <p class="serv-name"><strong>Atendimento emergencial</strong></p>
           </div>
         </div>
       </div>
     </section>
-    <!--End Serviços  --------------------------------------->
 
-    <!--Seção Dados ----------------------------------->
-    <section class="dados">
+    <!-- Seção de Benefícios -->
+    <section id="beneficios" class="beneficios">
       <div class="container">
-        <div class="dados-item">
-          <img src="img/cloud.png" alt="" />
-          <p><strong>+360</strong><br />Projetos concluídos</p>
-        </div>
-
-        <div class="dados-item">
-          <img src="img/manager.png" alt="" />
-          <p><strong>+890</strong><br />Clientes satisfeitos</p>
-        </div>
-
-        <div class="dados-item">
-          <img src="img/trophy.png" alt="" />
-          <p><strong>+4303</strong><br />Jornada de trabalho</p>
-        </div>
-
-        <div class="dados-item">
-          <img src="img/layer.png" alt="" />
-          <p><strong>+254</strong><br />Publicidade paga</p>
-        </div>
-      </div>
-    </section>
-    <!--End Dados ------------------------------------->
-
-    <!--Seção Clientes ------------------------------------->
-    <section class="clientes">
-      <div class="container">
-        <h3>Clientes e parceiros</h3>
-        <p>Prestamos serviços para todo tipo de empresa ou projeto</p>
+        <h3>Por que escolher a gente?</h3>
         <div class="rows-cards">
-          <!-- row card item 1-->
           <div class="row-card-item">
-            <img src="img/pfaudler.png" alt="" />
+            <i class="fa fa-clock-o"></i>
+            <p>Atendimento rápido e pontual</p>
           </div>
-          <!-- row card item 2-->
           <div class="row-card-item">
-            <img src="img/slack.png" alt="" />
+            <i class="fa fa-certificate"></i>
+            <p>Técnicos certificados</p>
           </div>
-          <!-- row card item 3-->
           <div class="row-card-item">
-            <img src="img/eliane-indiani.png" alt="" />
+            <i class="fa fa-thumbs-up"></i>
+            <p>Garantia no serviço</p>
           </div>
-          <!-- row card item 4-->
           <div class="row-card-item">
-            <img src="img/wow.png" alt="" />
+            <i class="fa fa-usd"></i>
+            <p>Preço justo e transparente</p>
+          </div>
+          <div class="row-card-item">
+            <i class="fa fa-home"></i>
+            <p>Atendimento em domicílio</p>
           </div>
         </div>
       </div>
     </section>
-    <!--End Clientes  -------------------------------------->
 
-    <!--Section Sobre -------------------------------------->
-    <section id="sobre" class="sobre">
+    <!-- Seção de Depoimentos -->
+    <section id="depoimentos" class="depoimentos">
       <div class="container">
-        <div class="sobre-text">
-          <h3>Sobre nós</h3>
-          <p>
-            Lorem ipsum, dolor sit amet consectetur adipisicing elit. Expedita
-            dolorem perspiciatis quam eveniet eius assumenda dolorum ea? At quam
-            nesciunt quas? Necessitatibus cum corporis fugit doloremque eveniet
-            quo aperiam dolor porro, neque, ad cumque, quis quia culpa
-            consequuntur deleniti provident vel quisquam. Tenetur, rerum
-            debitis.
-          </p>
-          <a class="btn animate-btn" href="contato.html">Saiba mais</a>
-        </div>
-        <div class="sobre-img">
-          <img src="img/sobre.jpg" alt="Sobre" />
-        </div>
-      </div>
-    </section>
-    <!--End Sobre --------------------------------------->
-
-    <!-- Seção Depoimentos ---------------------------------->
-    <section class="depoimentos">
-      <div class="container">
-        <h3>Depoimentos</h3>
-        <p>O que os clientes estão dizendo sobre nós</p>
+        <h3>Clientes satisfeitos</h3>
         <div class="cards">
-          <!-- card item 1-->
           <div class="card-item">
-            <img src="img/me.jpg" alt="Matheus" />
-            <p class="name-user">Herry Jones</p>
-            <p class="text-user">
-              Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
-              eiusmod tempor incididunt ut labore et dolore magna aliqua.
-            </p>
+            <p class="text-user">“Tive um problema com meu forno e o técnico resolveu tudo no mesmo dia. Super recomendo!”</p>
+            <p class="name-user">— Ana Paula, São Paulo</p>
             <div class="star">
               <i class="fa fa-star" aria-hidden="true"></i>
               <i class="fa fa-star" aria-hidden="true"></i>
               <i class="fa fa-star" aria-hidden="true"></i>
               <i class="fa fa-star" aria-hidden="true"></i>
-              <i class="fa fa-star-o" aria-hidden="true"></i>
+              <i class="fa fa-star" aria-hidden="true"></i>
             </div>
           </div>
-          <!--end card item 1-->
-
-          <!-- card item 2-->
-          <div class="card-item">
-            <img src="img/me.jpg" alt="Matheus" />
-            <p class="name-user">Herry Jones</p>
-            <p class="text-user">
-              Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
-              eiusmod tempor incididunt ut labore et dolore magna aliqua.
-            </p>
+           <div class="card-item">
+            <p class="text-user">“Atendimento nota 10 e preço justo. Meu fogão ficou novo em folha, virei cliente!”</p>
+            <p class="name-user">— Carlos Souza, Campinas</p>
             <div class="star">
               <i class="fa fa-star" aria-hidden="true"></i>
               <i class="fa fa-star" aria-hidden="true"></i>
               <i class="fa fa-star" aria-hidden="true"></i>
               <i class="fa fa-star" aria-hidden="true"></i>
-              <i class="fa fa-star-o" aria-hidden="true"></i>
+              <i class="fa fa-star" aria-hidden="true"></i>
             </div>
           </div>
-          <!--end card item 2-->
-
-          <!-- card item 3-->
-          <div class="card-item">
-            <img src="img/me.jpg" alt="Matheus" />
-            <p class="name-user">Herry Jones</p>
-            <p class="text-user">
-              Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
-              eiusmod tempor incididunt ut labore et dolore magna aliqua.
-            </p>
+           <div class="card-item">
+            <p class="text-user">“Equipe muito profissional e educada. Fizeram a limpeza preventiva do meu forno e o resultado foi impecável.”</p>
+            <p class="name-user">— Mariana Lima, Santos</p>
             <div class="star">
               <i class="fa fa-star" aria-hidden="true"></i>
               <i class="fa fa-star" aria-hidden="true"></i>
               <i class="fa fa-star" aria-hidden="true"></i>
               <i class="fa fa-star" aria-hidden="true"></i>
-              <i class="fa fa-star-o" aria-hidden="true"></i>
+              <i class="fa fa-star" aria-hidden="true"></i>
             </div>
           </div>
-          <!--end card item 3-->
         </div>
       </div>
     </section>
-    <!-- End Depoimentos --------------------------------->
 
-    <!-- Contato------------------------------------------>
+    <!-- Seção de Contato -->
     <section id="contato" class="contato">
       <div class="container">
-        <h3>Contato</h3>
-        <p>
-          Entre em contato que retornaremos em tempo recorde<br />para que seu
-          projeto não fique só no papel.
-        </p>
-
+        <h3>Fale conosco</h3>
         <div class="contato-info">
           <div class="left-side">
-            <div>
-              <i class="fa fa-map-marker"></i>
-              <p>
-                Av. Charles Schnneider, 1700 - Vila Costa<br />
-                CEP: 12040-900 - Taubaté/SP
-              </p>
-            </div>
-            <div>
-              <i class="fa fa-envelope"></i>
-              <p>comercial@techwork.com.br</p>
-            </div>
-            <div>
-              <i class="fa fa-phone"></i>
-              <p>+55 12 99164-9931</p>
-            </div>
-            <div class="links">
-              <a id="icon" href="#"><i class="fa fa-facebook"></i></a>
-              <a id="icon" href="#"><i class="fa fa-instagram"></i></a>
-              <a id="icon" href="#"><i class="fa fa-github"></i></a>
-              <a id="icon" href="#"><i class="fa fa-linkedin"></i></a>
-            </div>
+             <form action="https://api.staticforms.xyz/submit" method="post">
+              <label>Nome:</label>
+              <input type="text" name="name" required />
+              <label>Telefone:</label>
+              <input type="text" name="phone" required />
+              <label>Mensagem:</label>
+              <textarea name="message" cols="30" rows="10" required></textarea>
+              <button type="submit" class="btn">Enviar mensagem</button>
+               <input type="hidden" name="accessKey" value="fffa98ab-815c-4245-b7d4-10c496fdffdb"/>
+               <input type="hidden" name="redirectTo" value="obrigado.html"/>
+            </form>
           </div>
 
           <div class="right-side">
-            <form action="https://api.staticforms.xyz/submit" method="post">
-              <label>Nome:</label>
-              <input type="text" name="name" required autocomplete="none" />
-              <label>E-mail:</label>
-              <input type="email" name="email" required autocomplete="none" />
-              <label>Assunto:</label>
-              <input type="text" name="assunto" required autocomplete="none" />
-              <label>Mensagem:</label>
-              <textarea name="message" cols="30" rows="10" required ></textarea>
-              <div id="button">
-                <button type="submit" name="enviar" class="btn animate-btn">
-                  Enviar Mensagem
-                </button>
-              </div>
-
-              <input
-                type="hidden"
-                name="accessKey"
-                value="fffa98ab-815c-4245-b7d4-10c496fdffdb"
-              />
-              <input type="hidden" name="replyTo" value="@" />
-              <input
-                type="hidden"
-                name="redirectTo"
-                value="http://127.0.0.1:5500/obrigado.html"
-              />
-            </form>
+            <div>
+              <i class="fa fa-whatsapp"></i>
+              <p>(11) 99999-8888</p>
+            </div>
+             <div>
+              <i class="fa fa-phone"></i>
+              <p>(11) 4444-5555</p>
+            </div>
+            <div>
+              <i class="fa fa-envelope"></i>
+              <p>contato@manutencaoexpress.com</p>
+            </div>
+            <div>
+              <i class="fa fa-map-marker"></i>
+              <p>Atendemos toda a região da Grande São Paulo.</p>
+            </div>
           </div>
         </div>
       </div>
     </section>
 
-    <section class="mapa">
-      <div class="mapa">
-        <iframe
-          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3671.987005210367!2d-45.58438422388417!3d-23.024249342081127!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94ccf8675370199b%3A0x26b086d017a216fd!2sTaubat%C3%A9%20Shopping!5e0!3m2!1spt-BR!2sbr!4v1699924235021!5m2!1spt-BR!2sbr"
-          width="100%"
-          height="700"
-          style="border: 0"
-          allowfullscreen=""
-          loading="lazy"
-          referrerpolicy="no-referrer-when-downgrade"
-        ></iframe>
-      </div>
-    </section>
-    <!-- End Contato ------------------------------------->
-
-    <!--Footer ------------------------------------------->
+    <!-- Footer -->
     <footer>
       <div class="container">
-        <div class="footer-text">
-          <p>
-            Copyright © 2023 - <span>Techwork</span> | Todos os direitos
-            reservados.
-          </p>
-          <a href="#">Política de privacidade e proteção de dados pessoais.</a>
+        <div class="footer-links">
+            <a href="#home">Início</a>
+            <a href="#servicos">Serviços</a>
+            <a href="#beneficios">Benefícios</a>
+            <a href="#depoimentos">Depoimentos</a>
+            <a href="#contato">Contato</a>
         </div>
+        <div class="social-icons">
+            <a href="#"><i class="fa fa-whatsapp"></i></a>
+            <a href="#"><i class="fa fa-instagram"></i></a>
+            <a href="#"><i class="fa fa-facebook"></i></a>
+        </div>
+        <p>© 2025 Manutenção Expressa – Todos os direitos reservados</p>
       </div>
     </footer>
 
